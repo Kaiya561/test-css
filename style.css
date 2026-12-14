@@ -1,0 +1,11 @@
+.greeting {
+    color: purple; /*color*/
+    font-size: 30px; /*size*/
+    text-decoration: underline; /*밑줄*/
+    border: 2px double purple; /*테두리*/
+    -webkit-text-stroke: 1px black; /*글자에 바로 윤곽선*/
+}
+.gintama {
+    width: 1000px;
+    height: auto;
+}
